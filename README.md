@@ -23,7 +23,8 @@ The framework also provides AI-based strategic recommendations that support the 
 
 ## 3. Architecture Diagram
 
-![Architecture Diagram](assets/architecture.png)
+<img width="1078" height="643" alt="image" src="https://github.com/user-attachments/assets/bf50e29b-5703-43bc-884e-9764bdde24ff" />
+
 
 The proposed architecture integrates business strategy attributes, data analysis, AI-based predictive modelling, analytical visualisation and strategic recommendations into a unified decision-support framework.
 
@@ -49,37 +50,43 @@ The proposed framework is demonstrated through an organisational Human Resource 
 
 ### 5.1 Framework Dashboard
 
-![Framework Dashboard](assets/dashboard.png)
+<img width="993" height="466" alt="image" src="https://github.com/user-attachments/assets/55c47af2-7b94-4695-98e9-2a412432ad41" />
+
 
 The framework dashboard provides a consolidated interface for presenting business information, analytical findings and strategic insights. It enables decision-makers to understand relevant organisational attributes through a structured visual environment.
 
 ### 5.2 AI Predictive Model Accuracy
 
-![Predictive Model Accuracy](assets/predictive_model_accuracy.png)
+<img width="835" height="277" alt="image" src="https://github.com/user-attachments/assets/00331940-1bc3-45a7-86dc-211b85b98752" />
+
 
 The predictive model accuracy visualisation presents the performance of the AI model used within the framework. It supports the assessment and interpretation of the model's predictive capabilities.
 
 ### 5.3 Analytical Donut Chart
 
-![Analytical Donut Chart](assets/donut_chart.png)
+<img width="777" height="478" alt="image" src="https://github.com/user-attachments/assets/67ff7d4a-125e-4d56-8f66-6468d18111cf" />
+
 
 The analytical donut chart presents the proportional distribution of selected business attributes, allowing decision-makers to understand their relative contributions and relationships within the organisational context.
 
 ### 5.4 Analytical Bar Chart
 
-![Analytical Bar Chart](assets/bar_chart.png)
+<img width="777" height="517" alt="image" src="https://github.com/user-attachments/assets/f2c703f9-fc3a-4b19-b611-caf6e7444ecb" />
+
 
 The analytical bar chart provides a comparative representation of business attributes, supporting the identification of variations, performance differences and areas requiring managerial attention.
 
 ### 5.5 Analytical Area Chart
 
-![Analytical Area Chart](assets/area_chart.png)
+<img width="766" height="492" alt="image" src="https://github.com/user-attachments/assets/461e67d3-f6a1-4e54-8fa5-f7bfbfad1ec2" />
+
 
 The analytical area chart provides a visual representation of variations and patterns within the analysed business information, supporting the interpretation of organisational performance.
 
 ### 5.6 AI-Based Strategic Recommendations
 
-![Strategic Recommendations](assets/recommendations.png)
+<img width="1152" height="357" alt="image" src="https://github.com/user-attachments/assets/c305f263-78e4-451b-a4a1-7f2e87712571" />
+
 
 The AI-based recommendation output presents strategic insights derived from the analytical process. These recommendations assist decision-makers in identifying potential improvement opportunities and evaluating appropriate managerial actions based on the available business information.
 
