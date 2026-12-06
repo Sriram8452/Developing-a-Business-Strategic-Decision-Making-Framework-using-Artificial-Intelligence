@@ -34,15 +34,8 @@ Business-related information is processed through the analytical framework to ge
 
 The framework considers various business strategy attributes that influence organisational performance, competitive positioning and long-term business development.
 
-| S.No. | Business Strategy Attribute | Description |
-|---|---|---|
-| 1 | Customer Needs and Satisfaction | Analyses customer expectations, preferences, requirements and satisfaction levels to support customer-oriented business strategies. |
-| 2 | Competitor Moves and Pricing | Evaluates competitor activities, pricing strategies and market positioning to support competitive decision-making. |
-| 3 | Industry Trends and Technologies | Examines emerging industry developments, technological advancements and innovation opportunities. |
-| 4 | Market Size and Growth | Assesses market potential, demand patterns and business expansion opportunities. |
-| 5 | Regulatory Environment | Evaluates regulatory requirements and their potential influence on business operations and strategic decisions. |
-| 6 | Emerging Risks | Identifies potential internal and external threats that may affect organisational performance and business sustainability. |
-| 7 | Emerging Opportunities | Identifies potential opportunities for business growth, innovation, investment and strategic development. |
+<img width="1033" height="612" alt="image" src="https://github.com/user-attachments/assets/08a324a0-b133-41b0-a5c6-957602bb6eff" />
+
 
 ## 5. Output
 
